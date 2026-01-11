@@ -21,43 +21,84 @@
 
 
 <body>
+  <nav class="sticky-nav">
+    <div class="nav-container">
+        <a href="../about.html" class="nav-logo">my portfolio</a>
+    </div>
+  </nav>
   <section class="hero">
     <div class="left">
-        <h1>my portfolio</h1>
-        <img src="/images/profile.jpg" alt="Profile Image">
-        <p>MOHAMMED FARNAS ALI MUDABBIR</p>
+            <h1>my portfolio</h1>
+            <img src="../images/profile.jpg" alt="Profile Image">
+            <p>MOHAMMED FARNAS ALI MUDABBIR</p>
 
-        <div class="icon">
-            <a href="https://www.linkedin.com/in/mohammed-farnas-ali-mudabbir-/"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://youtube.com/@farnasalimudabbir?si=veho-7yh4OLEFrFH"><i class="fa-brands fa-youtube"></i></a>
-            <i class="fa-brands fa-square-instagram"></i>
-            <i class="fa-brands fa-square-x-twitter"></i>
+            <div class="icon">
+                <a href="https://www.linkedin.com/in/mohammed-farnas-ali-mudabbir-/"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://youtube.com/@farnasalimudabbir?si=veho-7yh4OLEFrFH"><i class="fa-brands fa-youtube"></i></a>
+                <i class="fa-brands fa-square-instagram"></i>
+                <i class="fa-brands fa-square-x-twitter"></i>
+            </div>
+
+            <div class="btn">
+                <a href="../about.html">About Me</a>
+                <a href="../experience/experience.html">Experience</a>
+                <a href="../education/index.html">Education</a>
+                <a href="../skills/index.html">Skills</a>
+                <a href="../certifications/index.html">Certifications</a>
+                <a href="../all-projects/index.html">Projects</a>
+                <a href="index.html">Contact</a>
+            </div>
         </div>
-
-
-        <div class="btn">
-          <a href="/about.html">About Me</a>
-          <a href="experience/experience.html">Experience</a>
-          <a href="/all projects/index.html">Projects</a>
-          <a href="/contact/index.html">Contact</a>
-      </div>
-      
-
-
-    </div>
     <div class="right">
       <div class="txt">
-        <h1>Contact Me</h1>
-        <hr>
+        <h1 class="contact-title">Get In Touch</h1>
+        <p class="contact-subtitle">Feel free to reach out! I'd love to hear from you.</p>
+        <hr class="section-divider">
 
-        <form class="form" action="" method="post">
-          <label for="name">Name:</label>
-          <input class="text-box" type="text" name="name" id="name" placeholder="Enter Your Name" required>
-          <label for="email">Email:</label>
-          <input class="text-box" type="email" name="email" id="email" placeholder="Enter Your Email" required>
-          <label for="message">Message:</label>
-          <textarea name="message" id="message" cols="30" rows="10" placeholder="Enter Your Message"></textarea>
-          <input class="btn" type="submit" value="Send">
+        <div class="contact-info">
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h3>Email</h3>
+              <p><a href="mailto:farnasali7@gmail.com">farnasali7@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-linkedin"></i>
+            <div>
+              <h3>LinkedIn</h3>
+              <p><a href="https://www.linkedin.com/in/mohammed-farnas-ali-mudabbir-/" target="_blank">Connect with me</a></p>
+            </div>
+          </div>
+        </div>
+
+        <hr class="section-divider">
+
+        <h2 class="form-title">Send Me a Message</h2>
+        <form class="contact-form" action="https://formspree.io/f/xyzgzrlb" method="POST">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Your message here..." rows="6" required></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
         </form>
 
       </div>

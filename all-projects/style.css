@@ -6,6 +6,51 @@
     font-family: "Poppins", Arial, Helvetica, sans-serif;
 }
 
+/* Sticky Navigation */
+.sticky-nav {
+  position: sticky;
+  top: 0;
+  background-color: #253342;
+  padding: 12px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.nav-container a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-container a.nav-logo {
+  font-size: 16px;
+  font-weight: 700;
+  margin-right: 20px;
+  color: #ffb84d;
+  border-bottom: none;
+}
+
+.nav-container a.nav-logo:hover {
+  color: #ffc966;
+}
+
+.nav-container a:hover {
+  color: #ffb84d;
+  border-bottom: 2px solid #ffb84d;
+}
+
 body {
     display: flex;
     flex-direction: column;
@@ -61,12 +106,16 @@ body {
 }
 
 .hero .left .btn {
-    display: inline-flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 10px;
     margin-top: 20px;
     width: 100%;
     max-width: 250px;
+}
+
+.hero .left .btn a:last-child {
+    grid-column: 1 / -1;
 }
 
 .hero .left .btn a {
@@ -99,12 +148,64 @@ body {
         position: static;
     }
 
+    .hero .left .btn {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+        max-width: 100%;
+    }
+
+    .hero .left .btn a {
+        flex: 1;
+        min-width: 80px;
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
     .hero .right {
         margin-left: 0;
     }
 
     .copy {
         margin-left: 0;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .left {
+        max-width: 280px;
+        position: fixed;
+        height: 100vh;
+    }
+
+    .right {
+        margin-left: 280px;
+        padding: 20px;
+    }
+
+    .box {
+        padding: 15px;
+    }
+}
+
+@media (min-width: 1025px) {
+    .hero {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+
+    .left {
+        max-width: 320px;
+        position: fixed;
+    }
+
+    .right {
+        margin-left: 320px;
+        padding: 30px;
+    }
+
+    .box {
+        padding: 20px;
     }
 }
 

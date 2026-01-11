@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "gilroy";
+    box-sizing: border-box;
+}
+
+html , body{
+    width: 100%;
+    height: 100%;
+}
+
+#top{
+    width: 100%;
+    height: 50%;
+    background-color: red;
+}
+
+#bottom{
+    width: 25%;
+    background-color: blue;
+}
+
+#bottom1{
+    width: 25%;
+    background-color: aqua;
+}
+#bottom2{
+    width: 25%;
+    background-color:bisque;
+}
+
+#bottom3{
+    width: 25%;
+    background-color:black;
+}
+
+#bottom4{
+    width: 25%;
+    background-color: brown;
+}
+
